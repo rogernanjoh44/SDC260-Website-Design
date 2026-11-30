@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Assignment: SDC260 3.6 Make It Click
+     Author: Roger Nguang Nanjoh
+     Last updated: November 29, 2026
+     Purpose: Contact page for the Collectible Books & Comics Store prototype. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Collectible Books and Comics: rare books, comics, and collector editions.">
+<title>Contact | Collectible Books & Comics</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer>
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html">Collectible Books & Comics</a>
+<p>Discover rare books and comics</p>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="products.html">Catalog</a>
+<a href="product-details.html">Product Details</a>
+<a href="cart.html">Cart</a>
+<a href="checkout.html">Checkout</a>
+<a href="about.html">About Us</a>
+<a href="contact.html" aria-current="page">Contact</a>
+</nav>
+</div>
+</header>
+<main id="main-content" class="wrap">
+<section>
+<h1>Contact us</h1>
+<p>Demo only. Use fictional information; no message is transmitted.</p>
+<form id="contact-form" novalidate>
+    <label for="contact-name">Full name</label>
+    <input id="contact-name" type="text"  >
+    <span class="error" id="contact-name-error">
+</span>
+    <label for="email">Email address (required)</label>
+    <input id="email" type="email" required >
+    <span class="error" id="email-error">
+</span>
+    <label for="subject">Subject</label>
+    <input id="subject" type="text"  >
+    <span class="error" id="subject-error">
+</span>
+<label for="message">Message (required)</label>
+<textarea id="message" required rows="5">
+</textarea>
+<span class="error" id="message-error">
+</span>
+<button class="button">Send demo message</button>
+<p id="contact-status" role="status">
+</p>
+</form>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; 2026 Collectible Books & Comics · Created by ROGNAN5104</p>
+<p>SDC260 Assignment 3.6 · Educational prototype; no payments are collected.</p>
+</div>
+</footer>
+</body>
+</html>

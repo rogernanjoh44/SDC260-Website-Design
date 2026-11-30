@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Assignment: SDC260 3.6 Make It Click
+     Author: Roger Nguang Nanjoh
+     Last updated: November 29, 2026
+     Purpose: Checkout page for the Collectible Books & Comics Store prototype. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Collectible Books and Comics: rare books, comics, and collector editions.">
+<title>Checkout | Collectible Books & Comics</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer>
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html">Collectible Books & Comics</a>
+<p>Discover rare books and comics</p>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="products.html">Catalog</a>
+<a href="product-details.html">Product Details</a>
+<a href="cart.html">Cart</a>
+<a href="checkout.html" aria-current="page">Checkout</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+<main id="main-content" class="wrap">
+<section>
+<h1>Checkout</h1>
+<p>Educational simulation only. Never enter real payment or personal information.</p>
+<div id="order-items">
+</div>
+<p id="total" role="status">
+</p>
+</section>
+<div class="checkout-grid">
+<section>
+<h2>Shipping information</h2>
+<form id="shipping-form" novalidate>
+    <label for="full-name">Full name (required)</label>
+    <input id="full-name" type="text" required >
+    <span class="error" id="full-name-error">
+</span>
+    <label for="street">Street address (required)</label>
+    <input id="street" type="text" required >
+    <span class="error" id="street-error">
+</span>
+    <label for="city">City (required)</label>
+    <input id="city" type="text" required >
+    <span class="error" id="city-error">
+</span>
+    <label for="state">State (two-letter US abbreviation) (required)</label>
+    <input id="state" type="text" required maxlength="2">
+    <span class="error" id="state-error">
+</span>
+    <label for="zip">ZIP code (required)</label>
+    <input id="zip" type="text" required inputmode="numeric">
+    <span class="error" id="zip-error">
+</span>
+    <label for="phone">Phone number (required)</label>
+    <input id="phone" type="tel" required >
+    <span class="error" id="phone-error">
+</span>
+<button class="button">Validate shipping</button>
+<p id="shipping-status" role="status">
+</p>
+</form>
+</section>
+<section>
+<h2>Purchase information</h2>
+<form id="purchase-form" novalidate>
+    <label for="card-name">Cardholder name (required)</label>
+    <input id="card-name" type="text" required >
+    <span class="error" id="card-name-error">
+</span>
+    <label for="card-number">Credit card number (required)</label>
+    <input id="card-number" type="text" required inputmode="numeric" autocomplete="off">
+    <span class="error" id="card-number-error">
+</span>
+    <label for="expiry">Expiration date (MM/YY) (required)</label>
+    <input id="expiry" type="text" required >
+    <span class="error" id="expiry-error">
+</span>
+    <label for="cvv">Security code (required)</label>
+    <input id="cvv" type="text" required inputmode="numeric" autocomplete="off">
+    <span class="error" id="cvv-error">
+</span>
+<div class="coupon">
+<label for="coupon">Coupon code (try READ10)</label>
+<input id="coupon" type="text">
+<button type="button" class="button" id="apply-coupon">Apply coupon</button>
+<p id="coupon-status" role="status">
+</p>
+</div>
+<button class="button">Place demo order</button>
+<p id="purchase-status" role="status">
+</p>
+</form>
+</section>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; 2026 Collectible Books & Comics · Created by ROGNAN5104</p>
+<p>SDC260 Assignment 3.6 · Educational prototype; no payments are collected.</p>
+</div>
+</footer>
+</body>
+</html>
