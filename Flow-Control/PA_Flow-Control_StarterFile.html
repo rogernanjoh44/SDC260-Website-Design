@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Author: Roger Nugang Nanjoh
+        Student ID: ROGNAN5104
+        Date: November 29, 2026
+        Assignment: 3.5 Performance Assessment - Flow Control
+        Purpose: Display park trails and collect visitor preferences.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenway Park Trail Recommender</title>
+    
+    <!-- STEP 4: Link external files -->
+    <link rel="stylesheet" href="PA_Flow-Control_StarterFile.css">
+    <script src="PA_Flow-Control_StarterFile.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <h1>Greenway Park Trail Recommender</h1>
+        <p>Discover trails based on your hiking level and park needs.</p>
+
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#trails">Trails</a></li>
+                <li><a href="#recommendation">Find a Trail</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <main>
+
+        <!-- INTRO SECTION -->
+        <section aria-label="Introduction">
+            <h2>Plan Your Outdoor Adventure</h2>
+            <p>
+                Use the trail explorer below to find safe, scenic paths throughout Greenway Park.
+            </p>
+        </section>
+
+        <!-- TRAIL LIST -->
+        <section id="trails">
+            <h2>Available Trails</h2>
+            <section id="trailContainer" class="grid"></section>
+        </section>
+
+        <!-- RECOMMENDER -->
+        <section id="recommendation">
+            <h2>Trail Finder</h2>
+
+            <!-- STEP 5: Trail recommendation form -->
+            <form id="trailForm">
+                <fieldset>
+                    <legend>Are you bringing pets?</legend>
+                    <label><input type="radio" name="pets" value="yes" required> Yes</label>
+                    <label><input type="radio" name="pets" value="no"> No</label>
+                </fieldset>
+                <label for="experience">Hiking experience level</label>
+                <select id="experience" name="experience" required>
+                    <option value="">Select experience</option>
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+                <button type="submit">Find My Trail</button>
+            </form>
+            
+
+            <aside id="result" aria-live="polite">
+                <h3>Results</h3>
+                <p id="recommendationText">Select your preferences to find a trail.</p>
+            </aside>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>Greenway Park • Open Daily Sunrise to Sunset</p>
+    </footer>
+</body>
+</html>
