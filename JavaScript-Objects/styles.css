@@ -1,0 +1,82 @@
+
+/*
+    Assignment: 5.2 In-Class Activity - JavaScript Objects
+    Author: Roger Nguang Nanjoh
+    Student ID: ROGNAN5104
+    Date: December 8, 2026
+    Purpose: Style the bookstore object demonstration.
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f5fa;
+    color: #243247;
+    line-height: 1.6;
+}
+
+header,
+footer {
+    background-color: #24466b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    padding: 30px 15px;
+}
+
+.product-card {
+    max-width: 550px;
+    margin: auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+button {
+    background-color: #24466b;
+    color: white;
+    padding: 12px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #17314e;
+}
+
+button:disabled {
+    background-color: #666666;
+    cursor: not-allowed;
+}
+
+button:focus-visible {
+    outline: 3px solid #b7791f;
+    outline-offset: 3px;
+}
+
+#status {
+    color: #166534;
+    font-weight: bold;
+}
+
+#book-price,
+#cart-total {
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
