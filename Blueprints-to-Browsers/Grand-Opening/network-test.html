@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Assignment: SDC260 5.5 Project - Grand Opening
+     Author: Roger Nguang Nanjoh
+     Student ID: ROGNAN5104
+     Last updated: December 8, 2026
+     Purpose: Network telemetry and launch history for the store prototype. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Collectible Books and Comics: rare books, comics, and collector editions.">
+<title>Network Connection Test | Collectible Books &amp; Comics</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+<script src="network-test.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html">Collectible Books &amp; Comics</a>
+<p>Discover rare books and comics</p>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="products.html">Catalog</a>
+<a href="product-details.html">Product Details</a>
+<a href="cart.html">Cart</a>
+<a href="checkout.html">Checkout</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+<a href="network-test.html" aria-current="page">Network Test</a>
+</nav>
+</div>
+</header>
+<main id="main-content" class="wrap">
+    <section class="network-panel">
+        <h1>Network Connection Test</h1>
+        <p id="network-status" role="status">Checking hosting environment...</p>
+        <p>Connection information is derived from the current page URL, not an internet connectivity probe.</p>
+    </section>
+    <section>
+        <h2>Network Telemetry</h2>
+        <div class="network-grid">
+            <article class="network-card"><h3>Local Host Name</h3><p id="host-name">Detecting...</p></article>
+            <article class="network-card"><h3>Current Communication Port</h3><p id="port-number">Detecting...</p></article>
+            <article class="network-card"><h3>Current Transmission Protocol</h3><p id="protocol">Detecting...</p></article>
+            <article class="network-card"><h3>Last Time Launched</h3><p id="last-launch">No previous launch recorded.</p></article>
+            <article class="network-card"><h3>Current Launch Time</h3><p id="current-launch">Detecting...</p></article>
+        </div>
+        <p><button class="button" id="refresh-network" type="button">Refresh Network Information</button></p>
+        <a class="button secondary" href="index.html">Return to Home</a>
+    </section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>&copy; 2026 Collectible Books &amp; Comics · Created by ROGNAN5104</p>
+<p>SDC260 Assignment 5.5 - Grand Opening · Educational prototype; no payments are collected.</p>
+</div>
+</footer>
+</body>
+</html>
