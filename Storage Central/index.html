@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Assignment: 4.6 Performance Assessment - Storage Central
+        Author: Roger Nugang Nanjoh
+        Student ID: ROGNAN5104
+        Date: December 7, 2026
+        Purpose: Display handmade crafts, shopping cart and purchase history.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Willow &amp; Pine Crafts</title>
+    <link rel="stylesheet" href="PA_Storage-Central_StarterFile.css">
+    <script src="PA_Storage-Central_StarterFile.js" defer></script>
+</head>
+<body>
+    <header><nav><h1>Willow &amp; Pine Crafts</h1><a href="#cart">View Cart (<span id="cart-count">0</span>)</a></nav></header>
+    <main>
+        <section class="welcome-section">
+            <h2>Handmade With Care</h2>
+            <p id="welcome-message">Explore our handcrafted collection.</p>
+            <p id="last-purchase"></p>
+        </section>
+        <section aria-label="Handmade products" class="product-grid" id="product-grid"></section>
+    </main>
+    <aside id="cart" class="cart-panel" aria-labelledby="cart-heading">
+        <h2 id="cart-heading">Your Cart</h2>
+        <p id="session-count"></p>
+        <div id="cart-items"></div>
+        <p id="cart-total">Total: $0.00</p>
+        <button id="clear-cart" type="button">Clear Cart</button>
+        <button id="checkout" type="button">Checkout</button>
+        <p id="notification" role="status"></p>
+    </aside>
+    <footer>Willow &amp; Pine Crafts &copy; 2026 | Designer: ROGNAN5104</footer>
+</body>
+</html>
