@@ -1,0 +1,159 @@
+/*
+    Assignment: SDC260 5.4 Performance Assessment - Launch Day
+    Author: Roger Nugang Nanjoh
+    Student ID: ROGNAN5104
+    Date: December 8, 2026
+    Purpose: Style the cool standby and warm uplink themes.
+*/
+/* =========================================
+     CYBER THEME PROVIDED
+     YOU MAY EDIT THIS FILE
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    transition: .5s;
+}
+
+header,
+footer {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 2rem;
+}
+
+section,
+aside {
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+article {
+    margin-top: 1.5rem;
+}
+
+/* =========================================
+     NAV
+========================================= */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    margin-top: 1rem;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+}
+
+/* =========================================
+     HERO
+========================================= */
+
+#hero {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+#heroTitle {
+    font-size: 3rem;
+    color: #e7e9ff;
+}
+
+#heroText {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+/* =========================================
+     BUTTONS
+========================================= */
+
+button {
+    margin-top: 1rem;
+    padding: 1rem;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus {
+    transform: translateY(-2px);
+}
+
+/* =========================================
+     RESPONSIVE
+========================================= */
+
+@media(max-width:768px) {
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    #heroTitle {
+        font-size: 2rem;
+    }
+
+}
+/* Ground Standby Mode: default cool palette. */
+body {
+    --background: #171c24;
+    --panel: #232c38;
+    --text: #e1eaf5;
+    --accent: #9cc9f5;
+    --border: #607c99;
+    background: var(--background);
+    color: var(--text);
+}
+
+/* Uplink Mode: warm amber palette. */
+body.uplink-mode {
+    --background: #1c130e;
+    --panel: #302015;
+    --text: #fff0d9;
+    --accent: #ffb454;
+    --border: #bd7835;
+}
+
+header, footer, section, aside {
+    background: var(--panel);
+    border: 1px solid var(--border);
+}
+section, aside { border-radius: 10px; }
+h1, h2, h3, nav a, #heroTitle { color: var(--accent); }
+body.uplink-mode #heroTitle { text-shadow: 0 0 14px #b85e20; }
+button {
+    background: var(--panel);
+    color: var(--accent);
+    border: 2px solid var(--accent);
+    border-radius: 6px;
+    font: inherit;
+}
+a:focus-visible, button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+#lastOnline { overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) {
+    body { transition: none; }
+    button:hover, button:focus { transform: none; }
+}
